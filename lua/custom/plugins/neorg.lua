@@ -1,0 +1,64 @@
+return {}
+-- return {
+--   'nvim-neorg/neorg',
+--   lazy = false, -- Disable lazy loading as some `lazy.nvim` distributions set `lazy = true` by default
+--   version = '*', -- Pin Neorg to the latest stable release
+--   config = function()
+--     require('neorg').setup {
+--       load = {
+--         ['core.defaults'] = {},
+--         ['core.highlights'] = {},
+--         ['core.summary'] = { config = { strategy = 'default' } },
+--         ['core.ui.calendar'] = {},
+--         ['core.concealer'] = {
+--           config = {
+--             icon_preset = 'diamond',
+--             conceallevel = 2,
+--             -- icons = {
+--             --   todo = {
+--             --     undone = {
+--             --       icon = '',
+--             --     },
+--             --   },
+--           },
+--         },
+--       },
+--       ['core.integrations.nvim-cmp'] = {},
+--
+--       ['core.completion'] = { config = { engine = 'nvim-cmp', name = '[Norg]' } },
+--       ['core.qol.toc'] = { config = { close_after_use = true } },
+--       -- ["external.jupyter"] = {},
+--       ['core.integrations.telescope'] = {},
+--       ['external.search'] = {
+--         config = {
+--           index_on_start = true,
+--         },
+--       },
+--       ['core.keybinds'] = {
+--         config = {
+--           default_keybinds = true,
+--           -- neorg_leader = "<leader>",
+--           -- LocalLeader = "<leader>",
+--         },
+--       },
+--       ['core.dirman.utils'] = {}, -- Manages Neorg workspaces
+--       ['core.dirman'] = {
+--         config = {
+--           workspaces = {
+--             notes = '~/docs/neorg/',
+--             -- uh = '~/Neorg/UH',
+--             -- teaching = '~/Neorg/UH/Teaching',
+--             -- playground = '~/Neorg/playground',
+--             -- NorgTutor = '~/Neorg/Norg-Tutorial',
+--             -- Tutorial = '~/Neorg/Tutorial',
+--             -- vimwiki = '~/Neorg/vimwiki',
+--             -- example_gtd = '~/Neorg/example_workspaces/gtd',
+--           },
+--           index = 'index.norg',
+--           default_workspace = 'notes',
+--           use_popup = true,
+--         },
+--       },
+--     }
+--   end,
+-- }
